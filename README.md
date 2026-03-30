@@ -1,4 +1,6 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+A web application that lets you upload CSV files and analyze them through a conversational AI interface. Ask questions about your data in plain English and get answers powered by Claude — from simple aggregations (sums, averages, counts) to complex multi-column analysis using custom scripts.
+
+Built with Next.js, PostgreSQL (via Prisma), and the Anthropic SDK.
 
 ## Getting Started
 
